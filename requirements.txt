@@ -14,4 +14,3 @@ scipy
 seaborn
 tqdm
 typer
--e .
